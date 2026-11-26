@@ -89,8 +89,35 @@ systemctl --user status pipewire
 ~~~
 
 ---
+### 3) USB speaker set up
+~~~bash
+# Get Updates
+sudo apt-get update
+sudo apt full-upgrade
+sudo reboot
+~~~
 
-### 3) Bluetooth speaker setup
+Once rebooted install pulseaudio (it might already be installed)
+
+~~~bash
+sudo apt-get install pulseaudio
+~~~
+
+Reboot again
+
+~~~bash
+sudo reboot
+
+#See what devices are detected USB speaker is usually listed as number 1
+cat /proc/asound/modules
+
+#Play female test sound
+speaker-test -c2 -twav -l7 -D plughw:1,0
+~~~
+
+
+
+### 3.5) Bluetooth speaker setup
 
 ~~~bash
 # Enter the Bluetooth controller
