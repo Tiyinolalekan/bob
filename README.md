@@ -227,7 +227,7 @@ Find your mic Source ID via `wpctl status`, then launch:
 
 ~~~bash
 # Example: MIC_TARGET=66 (replace with your actual Source ID)
-MIC_TARGET=66 python3 chatbot.py
+MIC_TARGET=72 python3 chatbot.py
 ~~~
 
 ---
