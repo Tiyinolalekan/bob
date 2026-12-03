@@ -161,7 +161,7 @@ pw-play /usr/share/sounds/alsa/Front_Center.wav
 wpctl status
 
 # Note the Source ID for your USB mic (e.g., 66) and set it as default:
-wpctl set-default <source-id>
+wpctl set-default 72
 
 # Quick record test from the default source
 pw-record --rate 44100 --channels 1 test.wav
